@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-02
+- Checked for a GTA 6 PC release date or official PC requirements: none announced yet, so release/spec pages are unchanged
+- Added guide: Can an RX 580 run GTA 6? (/guides/gta-6-rx-580.html)
+- Added guide: Can an RTX 3050 run GTA 6? (/guides/gta-6-rtx-3050.html)
+- Linked both new guides from the Will It Run page's related guides
+
 ## 2026-11-30
 - Checked for a GTA 6 PC release date or official PC requirements: none announced yet, so release/spec pages are unchanged
 - Added guide: Can a GTX 1060 run GTA 6? (/guides/gta-6-gtx-1060.html)
