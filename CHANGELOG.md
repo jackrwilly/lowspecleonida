@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-07
+- Checked for a GTA 6 PC release date or official PC requirements: none announced yet, so release/spec pages are unchanged (a Take-Two takedown notice dated Dec 3 referred to a future commercial release, but it is not a PC announcement)
+- Added guide: Is the RTX 5060 good for GTA 6? (/guides/gta-6-rtx-5060.html)
+- Added guide: Is an i3-12100F enough for GTA 6? (/guides/gta-6-i3-12100f.html)
+- Linked both new guides from the Will It Run page's related guides
+
 ## 2026-12-04
 - Checked for a GTA 6 PC release date or official PC requirements: none announced yet, so release/spec pages are unchanged
 - Added guide: Can an RX 7600 run GTA 6? (/guides/gta-6-rx-7600.html)
