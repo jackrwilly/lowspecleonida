@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09
+- Checked for a GTA 6 PC release date or official PC requirements: none announced yet (Take-Two's takedown notices still point to a PC release, but Rockstar has given no date or specs), so release/spec pages are unchanged
+- Added guide: Can a GTX 1650 run GTA 6? (/guides/gta-6-gtx-1650.html)
+- Added guide: Buying a prebuilt PC for GTA 6? What to check (/guides/gta-6-prebuilt-pc.html)
+- Linked both new guides from the Will It Run page's related guides
+
 ## 2026-12-07
 - Checked for a GTA 6 PC release date or official PC requirements: none announced yet, so release/spec pages are unchanged (a Take-Two takedown notice dated Dec 3 referred to a future commercial release, but it is not a PC announcement)
 - Added guide: Is the RTX 5060 good for GTA 6? (/guides/gta-6-rtx-5060.html)
