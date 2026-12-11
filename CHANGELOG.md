@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11
+- Checked for a GTA 6 PC release date or official PC requirements: none announced yet (nothing PC-related at The Game Awards on Dec 10; Rockstar's new Steam test apps are only speculation), so release/spec pages are unchanged
+- Added guide: Can an RX 6700 XT run GTA 6? (/guides/gta-6-rx-6700-xt.html)
+- Added guide: Is the Ryzen 7 5700X3D worth it for GTA 6? (/guides/gta-6-ryzen-7-5700x3d.html)
+- Linked both new guides from the Will It Run page's related guides
+
 ## 2026-12-09
 - Checked for a GTA 6 PC release date or official PC requirements: none announced yet (Take-Two's takedown notices still point to a PC release, but Rockstar has given no date or specs), so release/spec pages are unchanged
 - Added guide: Can a GTX 1650 run GTA 6? (/guides/gta-6-gtx-1650.html)
