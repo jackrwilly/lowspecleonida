@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14
+- Checked for a GTA 6 PC release date or official PC requirements: none announced yet (reports of a Q1 2027 PC window are secondhand and unconfirmed by Rockstar), so release/spec pages are unchanged
+- Added guide: Is the RX 9060 XT good for GTA 6? (/guides/gta-6-rx-9060-xt.html)
+- Added guide: Is an i5-10400F enough for GTA 6? (/guides/gta-6-i5-10400f.html)
+- Linked both new guides from the Will It Run page's related guides
+
 ## 2026-12-11
 - Checked for a GTA 6 PC release date or official PC requirements: none announced yet (nothing PC-related at The Game Awards on Dec 10; Rockstar's new Steam test apps are only speculation), so release/spec pages are unchanged
 - Added guide: Can an RX 6700 XT run GTA 6? (/guides/gta-6-rx-6700-xt.html)
