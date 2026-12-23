@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23
+- Checked for a GTA 6 PC release date or official PC requirements: none announced yet (latest coverage still finds no PC date, specs or store page from Rockstar; the early-2027 window is still only a GamesBeat report, and Take-Two's early-February earnings are seen as the next likely update), so release/spec pages are unchanged
+- Added guide: Is the RTX 4060 Ti good for GTA 6? (/guides/gta-6-rtx-4060-ti.html)
+- Added guide: Is the i5-13400F good for GTA 6? (/guides/gta-6-i5-13400f.html)
+- Linked both new guides from the Will It Run page's related guides
+
 ## 2026-12-21
 - Checked for a GTA 6 PC release date or official PC requirements: none announced yet (December coverage still finds no PC date, specs, store page or pre-order from Rockstar; the early-2027 window is still only a GamesBeat report), so release/spec pages are unchanged
 - Added guide: Can an RTX 3070 run GTA 6? (/guides/gta-6-rtx-3070.html)
