@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-30
+- Checked for a GTA 6 PC release date or official PC requirements: none announced yet (coverage as of Dec 29 still finds no PC date, specs or store page from Rockstar; the January–March 2027 window is still only a GamesBeat report citing unnamed sources), so release/spec pages are unchanged
+- Added guide: Can the Intel Arc A750 run GTA 6? (/guides/gta-6-intel-arc-a750.html)
+- Added guide: Can an i7-7700K run GTA 6? (/guides/gta-6-i7-7700k.html)
+- Linked both new guides from the Will It Run page's related guides
+
 ## 2026-12-28
 - Checked for a GTA 6 PC release date or official PC requirements: none announced yet (late-December coverage still finds no PC date, specs or Steam confirmation from Rockstar; recent news is Take-Two shutting down the unofficial "VODKA" PC port, and the Q1 2027 window is still only a GamesBeat report), so release/spec pages are unchanged
 - Added guide: Is the RX 7600 XT good for GTA 6? (/guides/gta-6-rx-7600-xt.html)
